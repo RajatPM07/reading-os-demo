@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="540" height="300" viewBox="0 0 540 300">
+  <defs>
+    <linearGradient id="sky" x2="0" y2="1">
+      <stop stop-color="#2f7268"/><stop offset=".6" stop-color="#a2c4a1"/><stop offset="1" stop-color="#ffe3ae"/>
+    </linearGradient>
+    <linearGradient id="fade">
+      <stop stop-color="#133e36"/><stop offset=".58" stop-color="#133e36" stop-opacity="0"/>
+    </linearGradient>
+    <path id="fir" d="M0 0-7 22-4 21-12 37-8 35-16 52-11 50-20 66-15 64-24 83H-2V96H2V83H24L15 64 20 66 11 50 16 52 8 35 12 37 4 21 7 22Z"/>
+    <g id="grove"><use href="#fir"/><use href="#fir" transform="translate(26 26) scale(.8)"/><use href="#fir" transform="translate(51 -11) scale(1.15)"/></g>
+    <filter id="paper"><feTurbulence type="fractalNoise" baseFrequency=".6" numOctaves="3" stitchTiles="stitch"/></filter>
+  </defs>
+  <path fill="url(#sky)" d="M0 0H540V300H0z"/>
+  <circle cx="362" cy="109" r="56" fill="#ffcc88"/>
+  <g fill="none" stroke="#153f38" stroke-width="2" stroke-linecap="round">
+    <path d="M245 79q7-2 12 4 2-7 10-9m9-15q10-2 14 4 3-8 13-9m-8 31q5-1 8 3 1-5 6-6"/>
+  </g>
+  <path fill="#739982" d="M70 177 224 108 259 124 280 115 348 154 431 110 449 114 540 74V300H0Z"/>
+  <path fill="#4c8274" d="M0 180 128 127 203 148 224 144 309 184 368 164 407 142 432 145 540 94V300H0Z"/>
+  <path fill="#2c675c" d="M0 95 Q65 72 156 140T325 204Q373 182 409 181T540 128V300H0Z"/>
+  <path fill="#f6c17e" d="M340 199q-63 10-5 14t-19 22q-84 18 63 65H235q-65-42 62-70t2-20q-14-6 41-11"/>
+  <g fill="#174f47"><use href="#grove" transform="translate(399 165) scale(.48)"/><use href="#grove" transform="translate(444 126) scale(.83)"/><path d="M540 140Q517 170 382 206L326 225Q464 212 540 261Z"/></g>
+  <g fill="#0b3833">
+    <use href="#grove" transform="translate(491 82) scale(1.74)"/>
+    <use href="#grove" transform="translate(415 185) scale(.72)"/>
+    <use href="#grove" transform="translate(152 107) scale(1.37)"/>
+    <use href="#grove" transform="translate(222 172) scale(.64)"/>
+    <path d="M0 165Q148 174 263 230L140 300H0ZM540 191Q479 219 345 239Q410 246 470 300H540Z"/>
+  </g>
+  <path filter="url(#paper)" opacity=".19" d="M0 0H540V300H0z"/>
+  <path fill="url(#fade)" d="M0 0H540V300H0z"/>
+</svg>

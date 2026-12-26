@@ -1,23 +1,35 @@
-# Reading OS
+# Reading OS demo
 
-A goal-driven nonfiction reading and learning companion, built for the Sarvam Year-End Hackathon's Read More Books track and intended to grow beyond it.
+Try a reading goal, compare books, save a passage and turn an idea into a small action. This mobile web demo uses **synthetic accounts and prewritten answers**. It runs locally without account setup, API keys or a database.
 
-Reading OS connects a goal to a suitable book, the ideas a reader remembers, and the actions they take. Readers can keep using physical books or their preferred reading app, capture their own takeaways and positions, and use the optional in-app reader for material they are permitted to process.
+## Run locally
 
-## Planned first increment
+Use Node.js 24.12 or newer and npm. From the project directory, run
 
-1. Sign in to a mobile-first PWA and save a goal.
-2. Check owned or saved books before recommending new titles; disclose verified metadata, estimated relevance and legitimate access.
-3. Record manual reading position or read an authorized sample in the app.
-4. Capture a source-linked takeaway and optionally try one recall question.
-5. Confirm a practical action; sync progress, export personal records, and test data isolation and recovery.
+```sh
+npm install --ignore-scripts --no-fund --no-audit
+npm run typecheck
+npm run build
+npm run preview -- --host 127.0.0.1
+```
 
-The approved architecture is React, TypeScript, Vite, Supabase, Cloudflare Pages and Sarvam. Sarvam will support goal interpretation, roadmap reasoning and source-grounded explanation or recall; permitted on-demand audio is planned. All live calls are gated by verified existing credits, cost reservation and authorization. No private PDFs, personal notes, secrets or real account data belong in this repository.
+Open the loopback address Vite prints. For development, use `npm run dev -- --host 127.0.0.1`. Both scripts select demo mode explicitly. Direct dependency versions are pinned. Transitive dependencies can vary between installs.
 
-## Demo source
+## Try it
 
-Arnold Bennett, *How to Live on 24 Hours a Day*, original text, [Project Gutenberg eBook 2274](https://www.gutenberg.org/ebooks/2274). The original author died in 1931. The original work's term in India expired at the end of 1991 under [Section 22 of the Indian Copyright Act](https://www.ipindia.gov.in/acts/copyright-act-1957/section-22). Use chapter anchors and the original public-domain text only; exclude modern protected editions, annotations, covers and narrations. Follow the source terms. No private or copyrighted book files will be published.
+1. Open **Goals** to add another learning goal and choose which one appears on **Today**. In **Roadmap**, look for books on Python, then save one to **Library**.
+2. In **Settings → Demo scenario**, choose **Reader · Sample text**. Open the book on **Today**. In **Paragraph 1 tools**, save your place and choose **Explain**. Select Hindi and press **Explain this paragraph**.
+3. In **Practice**, write a made-up note. Test your recall, then open **Insights** to find your note. Use **Actions** to plan a small next step.
+4. Try **Account B · JavaScript** in Settings, then switch back. Use **Sign out of demo** to clear demo records in this tab.
 
-## Status: December 25, 2026
+## What is simulated
 
-Project foundation and architecture are defined. Implementation, live API calls, deployment, installed-device testing, automated acceptance and backup restore are not complete yet. This README intentionally does not represent planned capabilities as functioning features. Setup and verified demonstration instructions will be added as implementation progresses. Public commits will reflect actual work; final hackathon submission is a separate step.
+- There is no real sign-in, server, cloud sync, audio, payment or live AI service. Reader labels such as “Generated explanation” describe a simulated result. Every answer is prewritten and marked in the demo. No provider is called.
+- Catalogue checks use sample responses. Book metadata and publisher links illustrate choices. Availability, price and access rights are unverified. Following an external link leaves the demo.
+- Use invented information only. Scenario records use browser session storage. A reload in the same tab can restore them. Demo exports are local downloads and persist separately. No private books, account details or personal notes are needed. The offline screen is a notice only.
+
+## Sample and attribution
+
+The Reader contains one original English paragraph from chapter XI of Arnold Bennett’s *How to Live on 24 Hours a Day*, beginning “The second suggestion is to think as well as to read.” The [plain-text source is eBook 2274](https://www.gutenberg.org/ebooks/2274). Bennett died in 1931. The original work entered the public domain in India after 1991 under [section 22 of the Copyright Act](https://www.ipindia.gov.in/acts/copyright-act-1957/section-22). Check the rules in your jurisdiction. No modern edition, cover or recording is included. The explanations and Hindi translation are new demo examples.
+
+See [third-party notices](THIRD_PARTY_NOTICES.md) for dependency licenses.
